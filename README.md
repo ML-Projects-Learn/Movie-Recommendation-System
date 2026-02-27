@@ -137,39 +137,10 @@ http://localhost:8501
 
 ---
 
-## 📊 Dataset
-
-The dataset contains movie metadata such as:
-
-- Movie Title
-- Overview
-- Genres
-- Cast
-- Crew
-- Keywords
-
----
-
-## 🔮 Future Improvements
-
-- Hybrid recommendation system
-- Collaborative filtering
-- User authentication
-- Cloud deployment
-- Poster caching for faster performance
-
----
-
 ## 👨‍💻 Author
 
 Ashish Kushwaha
 
 ---
 
-## ⭐ Support
 
-If you like this project, consider giving it a ⭐ on GitHub!
-=======
-# Movie-Recommendation-System
-In this project I have build a complete movie recommendation website using streamlit, I have used the dataset from kaggle(TMDB Dataset) .
->>>>>>> e9f39ed9bfef87b7d998a82419cec970237df684
